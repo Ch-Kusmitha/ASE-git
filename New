@@ -1,4 +1,4 @@
 git add.
 git status
 git pull origin main
-.
+git branch
