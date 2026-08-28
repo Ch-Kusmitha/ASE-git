@@ -1,0 +1,233 @@
+🔹 STEP 0: Programming Foundations (DO NOT SKIP)
+
+Before DSA, make sure you are comfortable with:
+Data types (int, float, char, double)
+Input / Output
+Conditions (if–else, switch)
+Loops (for, while)
+Functions
+Pointers / References (very important for C/C++)
+Time & Space Complexity
+       Big-O, Big-Ω, Big-Θ
+
+📌 Goal: Understand how code works internally.
+
+🔹 STEP 1: Arrays & Strings (CORE START)
+
+1️⃣ Arrays
+Learn:
+Traversal
+Insertion & Deletion
+Finding min/max
+Prefix Sum
+Sliding Window
+Two Pointer technique
+
+Practice:
+Subarray sum
+Rotate array
+Move zeros
+
+2️⃣ Strings
+Learn:
+String traversal
+Palindrome check
+Anagram
+Substrings
+Frequency counting
+
+Practice:
+Reverse string
+Longest substring
+
+🔹 STEP 2: Linked Lists
+Learn:
+Singly linked list
+Doubly linked list
+Insertion (beginning, end, position)
+Deletion
+Reverse linked list
+Detect & remove loop
+
+Practice:
+Merge two lists
+Middle of linked list
+
+📌 Why here? Helps understand pointers & memory.
+
+🔹 STEP 3: Stacks & Queues
+3️⃣ Stacks
+Learn:
+Stack operations
+Array & Linked List implementation
+
+Applications:
+    Valid parentheses
+    Infix → Postfix
+    Next Greater Element
+
+
+
+4️⃣ Queues
+Learn:
+Simple queue
+Circular queue
+Deque
+Priority queue (intro)
+
+Practice:
+Sliding window maximum
+
+🔹 STEP 4: Searching & Sorting
+5️⃣ Searching
+Linear Search
+Binary Search (MOST IMPORTANT)
+
+Practice:
+First & last occurrence
+Search in rotated array
+
+6️⃣ Sorting
+Learn in this order:
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort
+Quick Sort
+
+Understand:
+Stability
+Time complexity
+
+🔹 STEP 5: Hashing
+7️⃣ Hash Tables / Hash Maps
+Learn:
+Key–Value concept
+Collision handling
+Frequency maps
+
+Practice:
+Two Sum
+Longest consecutive sequence
+Subarray sum equals K
+📌 VERY IMPORTANT FOR INTERVIEWS
+
+🔹 STEP 6: Recursion & Backtracking
+8️⃣ Recursion
+Learn:
+Base case
+Recursive calls
+Stack memory
+
+Practice:
+Factorial
+Fibonacci
+Reverse array
+
+9️⃣ Backtracking
+Learn:
+Decision tree concept
+
+Practice:
+Permutations
+Combinations
+N-Queens
+Sudoku Solver
+
+🔹 STEP 7: Trees
+🔟 Binary Trees
+Learn:
+Tree structure
+
+Traversals:
+Inorder
+Preorder
+Postorder
+Level Order
+Height & Diameter
+
+1️⃣1️⃣ Binary Search Trees (BST)
+Learn:
+Insert
+Delete
+Search
+Validate BST
+
+1️⃣2️⃣ Heaps
+Learn:
+Min Heap / Max Heap
+Heapify
+Priority Queue
+
+Practice:
+K largest elements
+Heap sort
+
+🔹 STEP 8: Graphs
+1️⃣3️⃣ Graph Basics
+Learn:
+Graph representation
+Adjacency List
+Adjacency Matrix
+
+1️⃣4️⃣ Graph Traversal
+BFS
+DFS
+
+Practice:
+Cycle detection
+Connected components
+
+1️⃣5️⃣ Advanced Graph Algorithms
+Dijkstra Algorithm
+Topological Sort
+Union Find (Disjoint Set)
+
+🔹 STEP 9: Dynamic Programming (ADVANCED)
+1️⃣6️⃣ DP Basics
+Learn:
+Overlapping subproblems
+Memoization
+Tabulation
+
+Practice:
+Fibonacci
+Climbing stairs
+
+1️⃣7️⃣ DP Patterns
+0/1 Knapsack
+Longest Increasing Subsequence (LIS)
+Longest Common Subsequence (LCS)
+Matrix DP
+
+🔹 STEP 10: Greedy & Advanced Structures
+1️⃣8️⃣ Greedy Algorithms
+Practice:
+Activity selection
+Coin change
+Job sequencing
+
+1️⃣9️⃣ Tries
+Learn:
+Prefix tree
+Insert & search
+
+Practice:
+Word search
+Auto-complete
+
+2️⃣0️⃣ Segment Tree / Fenwick Tree
+Learn:
+Range queries
+Updates
+
+🔹 STEP 11: String Matching Algorithms
+Final level:
+KMP Algorithm
+Rabin-Karp
+Z Algorithm
+
+🧠 FINAL REMEMBER LINE
+Basics → Arrays → Linked Lists → Stack/Queue
+→ Search/Sort → Hashing → Recursion
+→ Trees → Graphs → DP → Advanced
